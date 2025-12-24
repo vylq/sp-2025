@@ -1,3 +1,5 @@
+<img width="1919" height="894" alt="image" src="https://github.com/user-attachments/assets/21957b9c-3ebc-46d0-a0aa-97b0430c5762" />
+
 ## Запуск
 
 ```
@@ -6,6 +8,7 @@ pip install -r requirements.txt
 ```
 
 В разных терминалах запустить:
+
 Producer
 
 ```
