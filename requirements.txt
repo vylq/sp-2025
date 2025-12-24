@@ -1,0 +1,8 @@
+kafka-python>=2.0.2
+python-dotenv>=1.0.1
+pydantic>=2.6.0
+streamlit>=1.36.0
+streamlit-autorefresh>=1.0.1
+pandas>=2.0.0
+plotly>=5.20.0
+clickhouse-connect>=0.7.10
